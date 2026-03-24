@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="9CA925B5-06AE-B27E-0A6B-7E99323F5125" name="Product" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="C214CED7-B120-B255-2ECB-50279EDA7B78" name="sale " seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="6B54AC01-9553-55AA-2BB2-55B8AC0FC64A" name="sale_item" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="A8AEDE50-18B9-0F5E-F83C-9E03DF2CB52B" name="product_sale_items" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" propertySourceId="9CA925B5-06AE-B27E-0A6B-7E99323F5125" propertyTargetId="6B54AC01-9553-55AA-2BB2-55B8AC0FC64A"/>
+   <object objectType="Relation" objectID="A419AA22-7E4F-21EF-9BC6-A33E6DA09E48" name="sale_contains_items" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" propertySourceId="C214CED7-B120-B255-2ECB-50279EDA7B78" propertyTargetId="6B54AC01-9553-55AA-2BB2-55B8AC0FC64A"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BF0C1BCE-DA81-C6FD-E941-640E3D4A7442" name="Product">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>9CA925B5-06AE-B27E-0A6B-7E99323F5125</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="product_id" id="7A4FC4D5-D6CC-8F3F-5B70-2778657CD586">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>2901F20F-362A-3635-9BD0-8C3389372B35</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="product_name" id="459B372C-8FBA-7431-75FF-37584311DC25">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>5489D414-858D-6D14-B91B-20EBD349C7A8</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="barcode" id="9867FCB7-6CC2-8BA5-9EFA-85ACFE2373FE">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>50D5BA9E-BFA1-AE74-1DE2-7D5B83EDE2DA</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="price" id="5F124B4A-86E3-27DA-C62C-F84BA9E3D40F">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>AB05D644-92E0-98EC-D331-E5A1F68008BC</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stock_quantity" id="59260660-B509-497F-8653-CEBB29DA13DA">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>897D9614-0EBE-5815-EC68-BC810ADEFB56</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6813642F-DE3D-4036-46C8-F7C791434EF8" name="Product_PK">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>82411AF7-F41A-373A-7E2B-854B383C28B9</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7A4FC4D5-D6CC-8F3F-5B70-2778657CD586"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

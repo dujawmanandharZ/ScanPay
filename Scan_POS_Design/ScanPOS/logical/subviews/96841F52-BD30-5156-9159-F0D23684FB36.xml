@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="96841F52-BD30-5156-9159-F0D23684FB36">
+<createdBy>lenovo</createdBy>
+<modifiedBy>lenovo</modifiedBy>
+<createdTime>2026-03-18 02:20:48 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="6B54AC01-9553-55AA-2BB2-55B8AC0FC64A" otype="Entity" vid="14AAD134-54A4-021B-4647-69362A6DDB72">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="514" y="20" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="9CA925B5-06AE-B27E-0A6B-7E99323F5125" otype="Entity" vid="5A4392C0-B5F3-61B5-901D-D775792E308F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="19" y="67" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="C214CED7-B120-B255-2ECB-50279EDA7B78" otype="Entity" vid="42DF52AA-4656-F51B-61D6-84DF4501008C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="495" y="270" width="170" height="110"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="A419AA22-7E4F-21EF-9BC6-A33E6DA09E48" otype="Relation" vid_source="42DF52AA-4656-F51B-61D6-84DF4501008C" vid_target="14AAD134-54A4-021B-4647-69362A6DDB72">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="589" y="270"/>
+<point x="589" y="130"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="A8AEDE50-18B9-0F5E-F83C-9E03DF2CB52B" otype="Relation" vid_source="5A4392C0-B5F3-61B5-901D-D775792E308F" vid_target="14AAD134-54A4-021B-4647-69362A6DDB72">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="189" y="98"/>
+<point x="514" y="98"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

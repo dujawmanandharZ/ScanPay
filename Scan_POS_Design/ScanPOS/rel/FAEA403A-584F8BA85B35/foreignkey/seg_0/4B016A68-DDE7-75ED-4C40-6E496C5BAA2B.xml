@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4B016A68-DDE7-75ED-4C40-6E496C5BAA2B" containerWithKeyObject="09FB8D05-D36C-2268-24E8-7654D56DB115" localFKIndex="C0BF6E79-D66A-E720-5B95-BAD27AD910B9" name="sale_item_sale_FK">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:06:17 UTC</createdTime>
+<generatorID>A419AA22-7E4F-21EF-9BC6-A33E6DA09E48</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<referredTableLongName>sale</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>73E4D0B1-6ADB-DFAD-653A-82E8A5339A6F</referredTableID>
+<keyObject>6B24A326-8371-B87D-6528-7FB4E2AF7565</keyObject>
+<referredKeyID>6B24A326-8371-B87D-6528-7FB4E2AF7565</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>sale_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

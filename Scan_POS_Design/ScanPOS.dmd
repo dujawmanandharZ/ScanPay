@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ScanPOS" id="8F028949-D22F-B9CF-6A25-057B456FA3CA" version="3.5">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:11:25 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>8F028949-D22F-B9CF-6A25-057B456FA3CA</designId>
+</OSDM_Design>

@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6B54AC01-9553-55AA-2BB2-55B8AC0FC64A" name="sale_item">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 03:54:58 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="sale_item_id" id="3CA95F16-65AF-DF0E-4972-435E96EAD6A5">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 03:55:26 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="quantity" id="3D4190AF-5276-8959-F041-68F8A81B14CE">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 03:55:47 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="unit_price" id="513AD189-5E03-DF4A-D572-BD194D729411">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 03:56:15 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="product_id" id="9570E352-7433-7DD7-653F-07ED7D34135A">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:02:57 UTC</createdTime>
+<generatorID>A8AEDE50-18B9-0F5E-F83C-9E03DF2CB52B</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<referedAttribute>2901F20F-362A-3635-9BD0-8C3389372B35</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sale_id" id="273F5BC5-73E2-5A73-E578-8B8145CDA796">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:05:22 UTC</createdTime>
+<generatorID>A419AA22-7E4F-21EF-9BC6-A33E6DA09E48</generatorID>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<referedAttribute>864B5B2F-08D0-051F-A01E-35D0C3661B0F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="616D6047-3CDA-11BE-9CC8-E9613600D654" name="sale_item PK">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 03:55:45 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3CA95F16-65AF-DF0E-4972-435E96EAD6A5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

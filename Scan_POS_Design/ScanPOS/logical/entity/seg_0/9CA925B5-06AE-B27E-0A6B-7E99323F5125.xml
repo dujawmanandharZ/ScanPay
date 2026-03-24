@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9CA925B5-06AE-B27E-0A6B-7E99323F5125" name="Product">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:22:42 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="product_id" id="2901F20F-362A-3635-9BD0-8C3389372B35">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:38:47 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="product_name" id="5489D414-858D-6D14-B91B-20EBD349C7A8">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:40:27 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="barcode" id="50D5BA9E-BFA1-AE74-1DE2-7D5B83EDE2DA">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:41:03 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="price" id="AB05D644-92E0-98EC-D331-E5A1F68008BC">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:41:31 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="stock_quantity" id="897D9614-0EBE-5815-EC68-BC810ADEFB56">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:42:21 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="82411AF7-F41A-373A-7E2B-854B383C28B9" name="Product PK">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:39:22 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2901F20F-362A-3635-9BD0-8C3389372B35</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

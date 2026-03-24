@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="34AF60CF-EA75-9A3D-ACBB-99329D9B9109" mainViewID="96841F52-BD30-5156-9159-F0D23684FB36">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 02:11:25 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

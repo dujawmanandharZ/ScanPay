@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="product_sale_items" directorySegmentName="seg_0" id="A8AEDE50-18B9-0F5E-F83C-9E03DF2CB52B">
+<createdBy>lenovo</createdBy>
+<createdTime>2026-03-18 04:02:57 UTC</createdTime>
+<ownerDesignName>ScanPOS</ownerDesignName>
+<engineerTo>
+<item key="FAEA403A-0C93-D61D-2883-584F8BA85B35" value="true"/>
+</engineerTo>
+<sourcePk>82411AF7-F41A-373A-7E2B-854B383C28B9</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9CA925B5-06AE-B27E-0A6B-7E99323F5125</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6B54AC01-9553-55AA-2BB2-55B8AC0FC64A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
